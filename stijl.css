@@ -13,18 +13,18 @@ header {
 }
 
 header h1 {
-    color: #1e3a8a;
+    color: #18cdec;
 }
 
 nav li a {
     padding: 3px;
     margin: 5px;
-    color: #1e3a8a;
+    color: #18cdec;;
     
 }
 
 nav li.current a {
-    background-color: #1e3a8a;
+    background-color: #18cdec;;
     color: #ffffff;
 }
 
@@ -39,7 +39,7 @@ main {
 }
 
 .card h2 {
-    color: #1e3a8a;
+    color: #18cdec;;
 }
 
 .card p {
@@ -62,7 +62,7 @@ main {
 }
 
 .skills-list li {
-    background-color: #1e3a8a;
+    background-color: #18cdec;;
     color: #ffffff;
 }
 
@@ -72,7 +72,7 @@ main {
 }
 
 footer {
-    background-color: #1e3a8a;
+    background-color: #0a84a2;;
     color: #ffffff;
     text-align: center;
 }
